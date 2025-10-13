@@ -1,0 +1,20 @@
+Weak Keys - RSA Crypto Challenge
+
+RSA Public Key:
+n = 32193216510801043
+e = 65537
+
+Instructions:
+This RSA implementation uses extremely weak prime numbers.
+Your task is to factor n into its two prime factors p and q.
+
+The flag format is: CTF{p_q}
+Where p is the smaller prime and q is the larger prime.
+
+Example: If p=11 and q=13, the flag would be CTF{11_13}
+
+Tools you might need:
+- Online integer factorization tools
+- Python for brute force factoring
+
+Good luck!
