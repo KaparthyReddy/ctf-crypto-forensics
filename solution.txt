@@ -1,0 +1,14 @@
+Broken File - Forensics Challenge
+
+The file header is corrupted. PNG files should start with:
+89 50 4E 47 0D 0A 1A 0A
+
+To fix it:
+1. Open the file in a hex editor
+2. Replace the first 8 bytes with the correct PNG header
+3. Save and open the image
+
+Or use command line:
+printf '\x89\x50\x4E\x47\x0D\x0A\x1A\x0A' | dd of=broken.png bs=1 count=8 conv=notrunc
+
+Then open the fixed image to see the flag!
