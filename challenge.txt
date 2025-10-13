@@ -1,0 +1,17 @@
+Layer Cake - Crypto Challenge
+
+Encrypted Message:
+NTA0NzUzN2I3OTM0NmMzMzY1MzU1ZjMwNzM1ZjMzNjE3MDMwNzEzMTYxNzQ3ZA==
+
+Instructions:
+This message has been encoded multiple times using different methods.
+You need to decode each layer to reveal the flag.
+
+Hint: The outermost layer is Base64. What comes after that?
+
+Tools you might need:
+- Base64 decoder
+- Hex decoder  
+- ROT13 decoder
+
+Flag format: CTF{...}
